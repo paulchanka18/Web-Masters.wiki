@@ -10,4 +10,4 @@
 
 ## Code: INFO-3602.
 
-## Lecturer: Dr. Pheadra Mohammed.
+## Lecturer: Dr. Phaedra Mohammed.
