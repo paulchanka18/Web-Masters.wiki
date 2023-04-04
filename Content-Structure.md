@@ -16,15 +16,19 @@ Figure 1.0 (Horizons Event Management Site Map).
 
 ## Page Templates:
 ![Home Page Wireframes 2](https://user-images.githubusercontent.com/60444164/229939986-30bea275-ef2e-4e0e-b29d-ec399fb1f35b.png)
+
 Figure 2.0 (Home Page Wireframe)
 
 ![past events page final](https://user-images.githubusercontent.com/60444164/229940157-402568ec-63e8-4082-9944-e5b28948e178.png)
+
 Figure 3.0 (Past Events Page Wireframe)
 
--> The above image feature the template for the sites Past Events page and a corresponding illustration of how a single past event page would look.
+-> The above image features the template for the sites Past Events page and a corresponding illustration of how a single past event page would look.
 
-![Uploading reviews page.png…]()
+![reviews page](https://user-images.githubusercontent.com/60444164/229940893-b4824274-6e90-4b06-86d9-b8d7512b7451.png)
 
+Figure 4.0 (Reviews Page Wireframes)
 
+->The above illustration in figure 4.0 depicts the how the reviews page would look and the expected single review when clicked by the user.
 
 
