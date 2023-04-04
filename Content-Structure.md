@@ -16,8 +16,8 @@ Figure 1.0 (Horizons Event Management Site Map).
 
 ## Page Templates:
 ![Home Page Wireframes 2](https://user-images.githubusercontent.com/60444164/229939986-30bea275-ef2e-4e0e-b29d-ec399fb1f35b.png)
-
 Figure 2.0 (Home Page Wireframe)
+
 
 ![past events page final](https://user-images.githubusercontent.com/60444164/229940157-402568ec-63e8-4082-9944-e5b28948e178.png)
 
