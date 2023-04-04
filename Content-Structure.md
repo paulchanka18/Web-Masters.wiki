@@ -13,3 +13,18 @@ Figure 1.0 (Horizons Event Management Site Map).
 -> The services page is page would initially display an array of images to the user of event types such as product launch, event production, etc as clickable images which when clicked would take the viewer to a sub page with a description of the event type along with a break down of services offered for the specific event type. This page is expected to be very visually appealing to the user with the use of separate images and descriptive text areas which go hand in hand to make the contents of the website very informative and persuasive in trying to convince the possible clients why Horizons Event Management system is the primer Event Management firm. The final is a "Book Us" page where the viewer would be met with a basic calendar when landing upon this page. However when a date on the calendar is pressed by the user, they are prompted to fill out a form to reserve a date for an event. This page adds a dynamic interactive feature to the website. 
 
 ->At the bottom of each page there would exist a footer which would include some information such as contact information as well as links to the company's social media accounts in the form of various icons. The footer would also include some dynamic links to certain pages within the website which clients would like the view. The header and footer together gives a cohesive feel to the website since it ensures that their is uniform design amongst all pages within Horizons Event Management website.
+
+## Page Templates:
+![Home Page Wireframes 2](https://user-images.githubusercontent.com/60444164/229939986-30bea275-ef2e-4e0e-b29d-ec399fb1f35b.png)
+Figure 2.0 (Home Page Wireframe)
+
+![past events page final](https://user-images.githubusercontent.com/60444164/229940157-402568ec-63e8-4082-9944-e5b28948e178.png)
+Figure 3.0 (Past Events Page Wireframe)
+
+-> The above image feature the template for the sites Past Events page and a corresponding illustration of how a single past event page would look.
+
+![Uploading reviews page.png…]()
+
+
+
+
