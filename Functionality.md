@@ -16,3 +16,9 @@ Venue Officer:
 * Password: 12345
 
 -> This user role would allow the individual to add new venues to the Venues custom-post-type on the website which is directly correlated to past-events on the website. The user can also add and remove existing venues to the website.
+
+Subscriber:
+*
+*
+
+-> This is a generic User role type from WordPress. Any user who completes the open registration to the website. This user would not have the ability to view the WordPress dashboard of the website but only the front end pages. The subscriber can only add posts to the blog styled reviews section.
