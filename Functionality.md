@@ -1,4 +1,4 @@
-## Website Roles:
+## Website User Roles:
 Event Manager:
 * Username: Event-Manager1
 * Password: Bestevent@Manager
