@@ -38,3 +38,9 @@ Figure 4.0 (Reviews Page Wireframes)
 Figure 5.0 (Services Wireframes)
 
 ->The above illustration in figure 5.0 depicts the sites services page and a corresponding illustration of how a single service page would look.
+
+![About us](https://cdn.discordapp.com/attachments/1079200346259333215/1092959779560902726/image.png)
+
+Figure 6.0 (About us)
+
+->The above illustration in figure 6.0 depicts a brief description of what horizons event management has to offer.
