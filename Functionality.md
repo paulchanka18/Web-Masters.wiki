@@ -23,6 +23,11 @@ Subscriber:
 
 -> This is a generic User role type from WordPress. Any user who completes the open registration to the website. This user would not have the ability to view the WordPress dashboard of the website but only the front end pages. The subscriber can only add posts to the blog styled reviews section.
 
+WordPress Admin:
+* UserName: Simmywill
+* Password: Sim@151995
+
+->The above is is the credentials for our sites Admin. This user role will have full access to the entire WordPress dashboard and can make changes with any custom post types and pages as they see fit. This user would also have the ability to add and remove users. 
 ## Queries:
 
 There are SIX (6) Queries Implemented in this Website
