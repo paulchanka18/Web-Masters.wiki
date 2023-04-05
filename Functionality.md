@@ -41,8 +41,8 @@ There are SIX (6) Queries Implemented in this Website
      that specific single review based on their IDs, it then displays the past-event along with its related reviewto the generic post listing
 
 2. On the "single-past-event.php" file there are three queries
-    -A custom field "Staff Member" is retrieved and a query is used to only retrieve and display the staff members whose post ID's are in rlation to the 
-    "past-event" (i.e. It will only display staff members specfici to each past-event)
+    -A custom field "Staff Member" is retrieved and a query is used to only retrieve and display the staff members whose post ID's are in relation to the 
+    "past-event" (i.e. It will only display staff members specific to each past-event)
     -The other query, querires the venues associated with each specific past-event from its relevant ID, so it will retrieve the venue object related to 
     the past-event and display it
     -There is also a query which retrieves all of the reviews related to that given event and lists it out (scroll to the bottom of the single-past- 
