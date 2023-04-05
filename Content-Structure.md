@@ -33,4 +33,8 @@ Figure 4.0 (Reviews Page Wireframes)
 
 ->The above illustration in figure 4.0 depicts the how the reviews page would look and the expected single review when clicked by the user.
 
+![Services](https://media.discordapp.net/attachments/1079200346259333215/1092958377266647080/image.png?width=1396&height=670)
 
+Figure 5.0 (Services Wireframes)
+
+->The above illustration in figure 5.0 depicts the sites services page and a corresponding illustration of how a single service page would look.
