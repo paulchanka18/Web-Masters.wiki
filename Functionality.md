@@ -37,7 +37,8 @@ There are SIX (6) Queries Implemented in this Website
     -There is also a query which retrieves all of the reviews related to that given event and lists it out (scroll to the bottom of the single-past- 
      events.php page
 
- Lastly there is a query on the single.php (single review). This query retrieves all past-event objects which are related (via custome fields) to that specific single review based on their IDs, it then displays the past-event along with its related reviewto the generic post listing
+     Lastly there is a query on the single.php (single review). This query retrieves all past-event objects which are related (via custome fields) to 
+     that specific single review based on their IDs, it then displays the past-event along with its related reviewto the generic post listing
 
 2. On the "single-past-event.php" file there are three queries
     -A custom field "Staff Member" is retrieved and a query is used to only retrieve and display the staff members whose post ID's are in rlation to the 
