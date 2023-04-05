@@ -7,3 +7,6 @@
 
 # Deploying Setbacks:
 * Finding suitable online resource which can deploy our live site.
+
+# Responsive Design:
+-> Unfortunately the theme selected for the base of this project does not support a responsive design therefore the site would not be responsive to smaller screen such as opening the site on the phone screen.
