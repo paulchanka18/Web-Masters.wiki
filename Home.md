@@ -1,3 +1,3 @@
 Welcome to the Web-Masters wiki!
 
-Live URL Link(http://web-masters123.infinityfreeapp.com/)
+All documentation for the Event Planner domain site can be found within the pages of this wiki !
